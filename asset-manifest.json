@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/yalladone/static/css/main.ed025bc0.css",
+    "main.js": "/yalladone/static/js/main.ab704ec7.js",
+    "static/js/453.0f183fcf.chunk.js": "/yalladone/static/js/453.0f183fcf.chunk.js",
+    "static/media/cairo-latin-700-normal.woff": "/yalladone/static/media/cairo-latin-700-normal.5bbf44cdc3094d062b81.woff",
+    "static/media/cairo-latin-400-normal.woff": "/yalladone/static/media/cairo-latin-400-normal.d3523213d13374faa2a1.woff",
+    "static/media/cairo-arabic-700-normal.woff": "/yalladone/static/media/cairo-arabic-700-normal.833c204bc148c91e6f8f.woff",
+    "static/media/cairo-arabic-400-normal.woff": "/yalladone/static/media/cairo-arabic-400-normal.99e0837583f42c3d9f15.woff",
+    "static/media/cairo-latin-700-normal.woff2": "/yalladone/static/media/cairo-latin-700-normal.de3ee125ce756c30135b.woff2",
+    "static/media/cairo-latin-400-normal.woff2": "/yalladone/static/media/cairo-latin-400-normal.115755d5d85ea3aa10e4.woff2",
+    "static/media/cairo-arabic-700-normal.woff2": "/yalladone/static/media/cairo-arabic-700-normal.b4370cf49720a94bc6af.woff2",
+    "static/media/cairo-arabic-400-normal.woff2": "/yalladone/static/media/cairo-arabic-400-normal.058cbf3782fbcd1fa0b4.woff2",
+    "static/media/cairo-latin-ext-700-normal.woff": "/yalladone/static/media/cairo-latin-ext-700-normal.2fe5ba9277e1148985d7.woff",
+    "static/media/cairo-latin-ext-400-normal.woff": "/yalladone/static/media/cairo-latin-ext-400-normal.ee585dee436c5f3a7547.woff",
+    "static/media/cairo-latin-ext-700-normal.woff2": "/yalladone/static/media/cairo-latin-ext-700-normal.eb6ea9f90796014147d2.woff2",
+    "static/media/cairo-latin-ext-400-normal.woff2": "/yalladone/static/media/cairo-latin-ext-400-normal.32c4aa2581621bf09b6f.woff2",
+    "index.html": "/yalladone/index.html",
+    "main.ed025bc0.css.map": "/yalladone/static/css/main.ed025bc0.css.map",
+    "main.ab704ec7.js.map": "/yalladone/static/js/main.ab704ec7.js.map",
+    "453.0f183fcf.chunk.js.map": "/yalladone/static/js/453.0f183fcf.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ed025bc0.css",
+    "static/js/main.ab704ec7.js"
+  ]
+}
